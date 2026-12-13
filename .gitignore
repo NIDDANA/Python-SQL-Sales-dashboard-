@@ -1,0 +1,16 @@
+# Python cache and environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Generated database and dashboard
+sales.db
+sales.db-journal
+output/
+
+# Notebook and editor metadata
+.ipynb_checkpoints/
+.vscode/
+.idea/
